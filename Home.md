@@ -30,7 +30,8 @@ Likewise, I will reframe the **leading question** and then break it down into it
 * Define how you define that there's a pattern, for example Pearson corr > |0.7| 
 * Plot only the most relevant patterns? Or all combinations of blood values?
 
-### What factors need to be taken into consideration that affect the way you interpret values?
+### Is there something else I need to take into consideration to read these values correctly?
+* What factors need to be taken into consideration that affect the way you interpret values?
 * Can sex, age influence the way you interpret values? For example, based on factor X we can say that value Y is normal, but are there ways in which as factors change, the interpretion, the meaning of the values change? What is normal through a factor, might be anormal through different factor
 
 ### Are my values normal?
