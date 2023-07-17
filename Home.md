@@ -1,4 +1,15 @@
-Welcome to the Blood Analysis wiki!
+Welcome to the Blood Analysis wiki! 
+
+_Are my hemoglobin levels too low?_
+
+_Given a 10% safety margin from the minimum recommended value, do my hemoglobin levels fall within this range or less?_ 
+
+It's the same question. The first is a common user/business question. The second is the technical question.
+
+Likewise, I will reframe the **leading question** and then break it down into its technical questions, requirements, steps.
+
+
+
 
 ### What are my low and high blood values? 
 
