@@ -1,0 +1,3 @@
+**Reference scale**: the scales, frameworks through which we interpret that a value is normal, low, high. It provides minimum, maximum, measurement. Example: Hemoglobin: 13-17 g/dL (men), 12-15 g/dL (women)
+
+**Scaling**: the process in which we scale values from a scale to another. Example: based on the previous example, based on that reference scale, the "12" in 12-15 g/dL of Hemoglobin in women, actually corresponds to 0, on a scale from 0-1. And "15" corresponds to 1.
