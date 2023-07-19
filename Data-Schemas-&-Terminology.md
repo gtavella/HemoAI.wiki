@@ -1,4 +1,4 @@
-###  Assumptions
+**Assumptions**
 1. In each test, there are specific features / columns for metadata or other information. Except for these columns, ALL other columns are for blood values
 2. ALL these columns for blood values are numerical, integer or float
 3. Be mindful when using pandas series or normal python lists. You need to specify that to the function concerned. 
@@ -57,14 +57,6 @@ We can say that a blood value is high or low only based on a reference scale. \
 | trigl                 |
 | prot_tot              |
 | ser_iron              |
-
-We can use different to . LYMPH refers to lymphocites, WBC is White Blood Cells etc.
-
-
-
-
-
-# Component
 
 
 
