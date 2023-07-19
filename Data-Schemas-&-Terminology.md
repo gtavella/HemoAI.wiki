@@ -4,7 +4,7 @@
 3. Be mindful when using pandas series or normal python lists. You need to specify that to the function concerned. 
 
 
-# Blood Tests
+# Blood tests
 We call blood tests (or results) where we see our blood values. The one our laboratory or doctor hand us over.
 
 This protocol defines how to work with this data.
@@ -12,9 +12,11 @@ This protocol defines how to work with this data.
 
 **Non-blood features (metadata)** \
 \
-`id_test`   = id of this test  \
-`date_test` = when the blood was donated (not when the test was delivered)               \
-`num_test`  = sequential number of your personal donations                \
+`id_test`    = id of this test  \
+`date_test`  = when the blood was donated (not when the test was delivered)               \
+`num_test`   = sequential number of your personal donations                \
+`sex`        = user's sex \
+`blood_type` = user's blood type      
 \
 Provides information about each blood test. Not to be analyzed, it's just metadata
 
