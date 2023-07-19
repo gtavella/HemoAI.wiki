@@ -4,7 +4,7 @@
 3. Be mindful when using pandas series or normal python lists. You need to specify that to the function concerned. 
 
 
-# Tests
+# Blood Tests
 We call blood tests (or results) where we see our blood values. The one our laboratory or doctor hand us over.
 
 This protocol defines how to work with this data.
