@@ -2,14 +2,23 @@ To find patterns in blood, I need specific algorithms.
 
 # Combination & permutation
 
-|  Input    | In/out type             | Function name       | With what?         | Order matters?        | Output      |
-| ------    |  --------               | --------            | --------           | --------              | --------    |
-|  1 lst   |  Series or list         |  self_combine       |  itself            | no                    | ? 
-|  1 lst   |  Series or list         |  self_permute       |  itself            | yes                   | ?
-|  2 lst  |  Series or list         |  other_combine      |  other list        | no                    | ?
-|  2 lst  |  Series or list         |  other_permute      |  other list        | yes                   | ?
+|  Input & Parameters  | In/out type             | Function name       | With what?         | Order matters?        | Output      |
+| ---------            |  --------               | --------            | --------           | --------              | --------    |
+|  lst, include_same   |  Series or list         |  self_combine       |  itself            | no                    | ? 
+|  lst, include_same   |  Series or list         |  self_permute       |  itself            | yes                   | ?
+|  lst1, lst2          |  Series or list         |  other_combine      |  other list        | no                    | ?
+|  lst1, lst2          |  Series or list         |  other_permute      |  other list        | yes                   | ?
 
-Question: does element A combine with itself? Example: AA, BB, CC etc.
+
+
+### Explanation parameters
+`include_same (True | default: False)` \
+Do you want to combine or permute value x with itself? XX, YY, ZZ etc.
+
+
+
+
+
 
 Examples.
 
@@ -59,3 +68,19 @@ Examples.
 `DA DB DC` \
 `EA EB EC` \
 `FA FB FC`
+
+
+# Scaling
+Different blood components have different scales. You want to convert the value in one scale in a 0-1 scale.
+
+Scaling is also useful for interpreting the significance of a certain numerical result. How significant is it to have 0.6 of Pearson Correlation?
+
+
+|  Input & Parameters                        | Input type                      | Function name       |        
+| ---------                                  | --------                        | --------            |                   
+| x, x_range, y_range, round_to              | number, number, number, integer | scale               |
+
+
+### Explanation parameters
+`y_range ((minimum y, maximum y) | default: (0,1))` \
+What target range do you want to convert x in?
