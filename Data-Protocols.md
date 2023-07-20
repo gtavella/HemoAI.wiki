@@ -31,6 +31,12 @@ Meaning of booleans 0-1:
 | rh_factor             | negative     | positive  
 
 
+So, what changes are we going to apply from the initial dataframe loaded directly from user, to the dataframe ready for analysis?
+
+What columns will be renamed, deleted, added, modified? What data types will change? How will missing values change?
+
+
+
 
 # Structure
 Every new Blood Test contains different information.
