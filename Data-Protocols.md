@@ -171,7 +171,7 @@ User input types in , in development, we always refer to a certain blood compone
 |--                       |--                           | -- 
 | blood_type              |  Blood Type                 | string
 | rh_pheno                |  Rh phenotype               | string
-| kell_antigen            |  Keel Antigen               | string
+| kell_antigen            |  Kell Antigen               | string
 | date_test               |  Date test                  | date
 | id_test                 |  ID test                    | string
 | num_test                |  Test number                | integer
