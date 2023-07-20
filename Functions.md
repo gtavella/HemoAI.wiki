@@ -1,4 +1,4 @@
-To find patterns in blood, I need specific algorithms. 
+Here you find the main functions and algorithms.
 
 # Combination & permutation
 
