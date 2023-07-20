@@ -1,3 +1,38 @@
+# Final dataframe
+
+After cleaning, formatting and organizing data, this is the final dataframe you'll be working with to do your analyses.
+
+Note: the number of Components can vary.
+
+
+
+| column                |  type           | example 1                   |   example 2
+|--                     |--               |--                           | --            
+| blood_type            | string          | A                           |  AB
+| rh_factor             | integer         | 0                           |  1
+| sex                   | integer         | 1                           |  0
+| kell_antigen          | string          | KK                          |   
+| rh_phenotype          | string          | CcDEe                       |   
+| id_test               | string          | 010165                      | 014422  
+| date_test             | date            | 8/13/2017 16:55:00          | 10/21/2018 17:10:00 
+| num_test              | integer         | 4                           | 11 
+| MCHC                  | float           | 33.6100                     | 28.7500
+| PLT                   | float           | 178.0000                    | 208.0000
+| ..                    | ..              | ..                          | ..
+| HIV_NAT               | string          | negative                    | negative
+
+
+
+Meaning of booleans 0-1:
+
+| column                |  0           | 1   
+|--                     |--            |--                    
+| sex                   | female       | male        
+| rh_factor             | negative     | positive  
+
+
+
+# Structure
 Every new Blood Test contains different information.
 
 It contains metadata about the blood itself (e.g. the blood type), about the test (e.g. when the blood was donated) and about the person (e.g. male or female).
