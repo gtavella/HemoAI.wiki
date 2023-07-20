@@ -2,12 +2,12 @@ To find patterns in blood, I need specific algorithms.
 
 # Combination & permutation
 
-|  Input & Parameters  | In/out type             | Function name       | With what?         | Order matters?        | Output      |
-| ---------            |  --------               | --------            | --------           | --------              | --------    |
-|  lst, include_same   |  Series or list         |  self_combine       |  itself            | no                    | ? 
-|  lst, include_same   |  Series or list         |  self_permute       |  itself            | yes                   | ?
-|  lst1, lst2          |  Series or list         |  other_combine      |  other list        | no                    | ?
-|  lst1, lst2          |  Series or list         |  other_permute      |  other list        | yes                   | ?
+|  Input & Parameters        | Function name       | With what?         | Order matters?        | Output      |
+| ---------                  | --------            | --------           | --------              | --------    |
+|  lst, include_same         |  self_combine       |  itself            | no                    | ? 
+|  lst, include_same         |  self_permute       |  itself            | yes                   | ?
+|  lst1, lst2                |  other_combine      |  other list        | no                    | ?
+|  lst1, lst2                | other_permute      |  other list        | yes                   | ?
 
 
 
