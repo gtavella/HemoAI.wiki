@@ -1,5 +1,30 @@
 **Logic and flow of the program.**
 
+* Have blood test file in csv
+
+* Have default Reference scale in csv
+
+* Have Components map in csv
+
+* Define what are Metadata and Components 
+
+
+* Define the final dataframe that you'll be working with
+
+* Define Reference scale
+
+* Define Components map
+
+* Have 
+
+Outcome: a standardized dataframe, with predictable column names, where you know what to expect regardless of input data.
+
+
+
+
+-------------------
+
+
 * Define a "safety margin" applied to the ends of the recommended range. Example: 10% safety margin means that if the blood value is 10% close or less to the recommended minimum, or 10% close or more than the recommended maximum, it is classified as "low" or "high" 
 * Calculate percentages from the minimum value, i.e. my platelets are 8% lower than minimum (-8%), 34% higher than maximum (+134%). 
 * In which quantile is blood value?
