@@ -12,7 +12,7 @@ Note: the number of Components can vary.
 | rh_factor             | integer         | 0                           |  1
 | sex                   | integer         | 1                           |  0
 | kell_antigen          | string          | KK                          |   
-| rh_phenotype          | string          | CcDEe                       |   
+| rh_pheno              | string          | CcDEe                       |   
 | id_test               | string          | 010165                      | 014422  
 | date_test             | date            | 8/13/2017 16:55:00          | 10/21/2018 17:10:00 
 | num_test              | integer         | 4                           | 11 
@@ -83,7 +83,7 @@ Thus, whatever blood component was mispelled will be automatically be left out b
 | Features / Columns      |
 | -------                 | 
 | blood_type              | 
-| rh_phenotype            |  
+| rh_pheno                |  
 | kell_antigen            |  
 
 
@@ -164,7 +164,7 @@ User input types in , in development, we always refer to a certain blood compone
 | short                   |  long                       |  type
 |--                       |--                           | -- 
 | blood_type              |  Blood Type                 | string
-| rh_phenotype            |  Rh phenotype               | string
+| rh_pheno                |  Rh phenotype               | string
 | kell_antigen            |  Keel Antigen               | string
 | date_test               |  Date test                  | date
 | id_test                 |  ID test                    | string
