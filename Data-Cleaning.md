@@ -73,43 +73,62 @@ Thus, whatever blood component was mispelled will be automatically be left out b
 
 # Values
 
+
+## Numeric
 As you can clearly see, numeric Blood Values consitute the majority of our data, and it's pretty much what any blood test is all about. 
 
-| Component (short)     |  Component (long)   |
-|--                     |--                   |
-| WBC                   | White Blood Count
-| BC                    | Blood Count
-| HGB                   | Hemoglobin
-| HCT                   |
-| MCV                   |
-| MCH                   |
-| MCHC                  |
-| PLT                   |
-| NEUT                  |
-| LYMPH                 |
-| EOS                   |
-| chol                  |
-| ALT                   |
-| AST                   |
-| creat                 |
-| trigl                 |
-| prot_tot              |
-| ser_iron              |
+
+..     | ..      | ..      |  ..
+--     | --      | --      | --      
+.      |  .      | .       | .
 
 
 
-Non-numeric
+## Non-numeric
+
+..     | ..      | ..      |  ..
+--     | --      | --      | --      
+.      |  .      | .       | .
 
 
+
+# Components map
+
+| short                 |  long                                       |  type
+|--                     |--                                           | -- 
+| WBC                   | White Blood Count                           | numeric
+| BC                    | Blood Count                                 | numeric 
+| HGB                   | Hemoglobin                                  | numeric  
+| HCT                   | Hematocrit                                  | numeric 
+| MCV                   | Mean Corpuscular Volume                     | numeric 
+| MCH                   | Mean Corpuscular Hemoglobin                 | numeric 
+| MCHC                  | Mean Corpuscular Hemoglobin Concentration   | numeric 
+| PLT                   | Platelets                                   | numeric 
+| NEUT                  | Neutrophils                                 | numeric 
+| LYMPH                 | Lymphocytes                                 | numeric 
+| EOS                   | Eosinophils                                 | numeric 
+| chol                  | Cholesterol                                 | numeric 
+| ALT                   | Alanine Transaminase                        | numeric 
+| AST                   | Aspartate Transferase                       | numeric 
+| creat                 | Creatinine                                  | numeric 
+| trigl                 | Triglycerides                               | numeric 
+| prot_tot              | Total protein                               | numeric 
+| ser_iron              | Serum iron                                  | numeric 
+| anti_HCV	        | Hepatitis C virus Antibodies                | non-numeric
+| HCVNAT	        | Nucleic Acid Amplification Testing for HCV  | non-numeric
+| HIV_NAT               | Nucleic Acid Amplification for HIV          | non-numeric
+| HBV_NAT               | Nucleic Acid Amplification for Hepatitis B virus      | non-numeric
+| virology              | screening virology (HBsAg- HCV- HIV- syphilis) | non-numeric
+| HIV_COMBO	        |  ?                                           | non-numeric
+| anti_syph             | Syphilis Antibodies                         | non-numeric
+| HBsAg                 | Hepatitis B surface antigen                  | non-numeric
 
 
 # Reference scale
 
 My hemoglobin is low - how do you know? You can only know based on the comparison you make between the hemoglobin value and the interval, or range, of the recommended, normal values. We call the latter a _Reference scale_. \
 
-
-`comp_short` = shortened version of the blood component. LYMPH, PLT, WBC etc.	\
-`comp_long`  = long version of the blood component. Lymphocites, platelets, white blood cells etc. \
+`component`  = long version of the blood component. Lymphocites, platelets, white blood cells etc. \
 `measure`    = in what scale the component gets measured. 10^6/μl, mg/dl, μg/dl etc.	\
 `min`	     = minimum value for this component    \
 `max`        = maximum value for this component    
@@ -117,7 +136,7 @@ My hemoglobin is low - how do you know? You can only know based on the compariso
 
 By default, I will use the Reference scale of my laboratory, where they do my analysis. Here:
 
-Component   |  Measure  | Minimum   |  Maximum  
+Component   |  Measure  | Min       |  Max  
 --          | --        | --        | --      
 WBC         |  10^3/μl  | 3.70      | 10.00
 BC          |  10^6/μl  | 4.06      | 6.00
