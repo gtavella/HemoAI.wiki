@@ -8,15 +8,15 @@ Now, most components are numeric values (float), however some components also ha
 
 Hence the following structure: 
 
-**Blood Test > Metadata, Values**
+**Blood Test > Metadata, Components**
 
 As the name suggests Metadata is all about extra information or context.
 
 **Metadata > Blood, Test, Person**
  
-And the actual blood values. 
+And the actual blood components values. 
 
-**Values > Numeric, Non-numeric**
+**Components > Numeric, Non-numeric**
 
 
 Let's now better understand what we can consider as Metadata and what we consider as Values. This will help us have a crystal-clear view of what data to analyze, what data to leave out, what to do with what, and eventually have predictable data types to work with during development - regardless of user input. 
@@ -35,9 +35,9 @@ As long as the difference is minor, thus there's only some extra whitespacing, a
 etc.
 
 
-## On Values
+## On Components
 
-With Values the behavior is more strict. You need to type in **exactly** the component you mean, either in short or full name. Why? Because the software cannot recognize if that was a mistake, or if it's a new blood component. 
+With Components the behavior is more strict. You need to type in **exactly** the component you mean, either in short or full name. Why? Because the software cannot recognize if that was a mistake, or if it's a new blood component. 
 
 Spelling WBCF instead of `WBC` can mean two completely different things. Instead, if the software finds White Blood Cells, it's ok because it can recognize it. The software will _only_ read columns it knows and leave out the rest. 
 
@@ -76,7 +76,7 @@ Thus, whatever blood component was mispelled will be automatically be left out b
 
 
 
-# Values
+# Components
 
 
 ## Numeric
