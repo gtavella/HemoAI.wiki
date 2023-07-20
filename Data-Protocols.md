@@ -122,6 +122,30 @@ User input types in , in development, we always refer to a certain blood compone
 | HBsAg                 | Hepatitis B surface antigen                  | non-numeric
 
 
+
+
+# Metadata map
+
+| short                   |  long                       |  type
+|--                       |--                           | -- 
+| blood_type              |  Blood Type                 | string
+| rh_phenotype            |  Rh phenotype               | string
+| kell_antigen            |  Keel Antigen               | string
+| date_test               |  Date test                  | date
+| id_test                 |  ID test                    | string
+| num_test                |  Test number                | integer
+| sex                     |  Sex                        | boolean string
+
+How the data will be transformed:    \
+
+`blood_type` (A+ AB- O+ ..) --> `blood_type` (A AB O ..) AND new column `rh_factor` (+|-) \
+`sex` (M|F)  --> `sex` (1|0)
+
+
+
+
+
+
 # Reference scale
 
 My hemoglobin is low - how do you know? You can only know based on the comparison you make between the hemoglobin value and the interval, or range, of the recommended, normal values. We call the latter a _Reference scale_. \
