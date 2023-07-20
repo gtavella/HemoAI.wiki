@@ -22,7 +22,9 @@ And the actual blood values.
 Let's now better understand what we can consider as Metadata and what we consider as Values. This will help us have a crystal-clear view of what data to analyze, what data to leave out, what to do with what, and eventually have predictable data types to work with during development - regardless of user input. 
 
 
-### Columns behavior - Metadata
+# Columns behavior 
+
+## On Metadata
 There's a level of flexibility to how features/columns are called. While the developer will _always_ use `blood_type`, the user might a column called type blood, blood type, Type Blood etc.
 
 As long as the difference is minor, thus there's only some extra whitespacing, an underscore or hyphen, it will read the column correctly. Thus, all of the following will work. The same applies for all other Metadata columns. These are all ok:
@@ -32,17 +34,20 @@ As long as the difference is minor, thus there's only some extra whitespacing, a
 `  Blood-type` \
 etc.
 
-### Columns behavior - Values
-With Values the situation is more strict. You need to type in **exactly** the component you mean, either in short or full name. Why? Because the software cannot recognize if that was a mistake, or if it's a new blood component. 
+
+## On Values
+
+With Values the behavior is more strict. You need to type in **exactly** the component you mean, either in short or full name. Why? Because the software cannot recognize if that was a mistake, or if it's a new blood component. 
 
 Spelling WBCF instead of `WBC` can mean two completely different things. Instead, if the software finds White Blood Cells, it's ok because it can recognize it. The software will _only_ read columns it knows and leave out the rest. 
 
 Thus, whatever blood component was mispelled will be automatically be left out because it cannot find a corresponding component. Thus, before starting any analysis, make sure that all the data has been loaded correctly.
 
 
+
 # Metadata
 
-## Blood Metadata
+## Blood
 
 
 | Features / Columns      |
@@ -52,7 +57,7 @@ Thus, whatever blood component was mispelled will be automatically be left out b
 | kell_antigen            |  
 
 
-## Test Metadata
+## Test
 
 | Features / Columns    |
 | -------               | 
@@ -61,7 +66,7 @@ Thus, whatever blood component was mispelled will be automatically be left out b
 | num_test              |  
 
 
-## Person Metadata
+## Person
 
 | Features / Columns      |
 | -------                 | 
@@ -75,24 +80,22 @@ Thus, whatever blood component was mispelled will be automatically be left out b
 
 
 ## Numeric
-As you can clearly see, numeric Blood Values consitute the majority of our data, and it's pretty much what any blood test is all about. 
 
+Numeric Blood Values consitute the majority of our data, and it's pretty much what any blood test is all about. 
 
-..     | ..      | ..      |  ..
---     | --      | --      | --      
-.      |  .      | .       | .
-
+See table below.
 
 
 ## Non-numeric
 
-..     | ..      | ..      |  ..
---     | --      | --      | --      
-.      |  .      | .       | .
-
+See table below.
 
 
 # Components map
+
+We use this to map values, so . We can use to 
+Typical flow:
+User input types in , in development, we always refer to a certain blood component with the _short_ version.
 
 | short                 |  long                                       |  type
 |--                     |--                                           | -- 
@@ -136,7 +139,7 @@ My hemoglobin is low - how do you know? You can only know based on the compariso
 
 By default, I will use the Reference scale of my laboratory, where they do my analysis. Here:
 
-Component   |  Measure  | Min       |  Max  
+comp        |  measure  | min       |  max  
 --          | --        | --        | --      
 WBC         |  10^3/μl  | 3.70      | 10.00
 BC          |  10^6/μl  | 4.06      | 6.00
