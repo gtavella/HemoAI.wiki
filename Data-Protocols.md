@@ -25,21 +25,16 @@ Let's now better understand what we can consider as Metadata and what we conside
 # Columns behavior 
 
 ## On Metadata
-There's a level of flexibility to how features/columns are called. While the developer will _always_ use `blood_type`, the user might a column called type blood, blood type, Type Blood etc.
+After some self-debating, I've decided. Column names are unique, and column names who don't match exactly the already defined column names, will be left out.
 
-As long as the difference is minor, thus there's only some extra whitespacing, an underscore or hyphen, it will read the column correctly. Thus, all of the following will work. The same applies for all other Metadata columns. These are all ok:
-`blood type ` \
-`BloodType` \
-`blood Type` \
-`  Blood-type` \
-etc.
+Therefore, when playing with column names, leave them exactly as they are. Don't modify anything, keep the case as it is.
 
 
 ## On Components
 
-With Components the behavior is more strict. You need to type in **exactly** the component you mean, either in short or full name. Why? Because the software cannot recognize if that was a mistake, or if it's a new blood component. 
+Same goes for Components. You need to type in in **exactly** the component you mean, in short format.
 
-Spelling WBCF instead of `WBC` can mean two completely different things. Instead, if the software finds White Blood Cells, it's ok because it can recognize it. The software will _only_ read columns it knows and leave out the rest. 
+Spelling WBCF instead of `WBC` can mean two completely different things.
 
 Thus, whatever blood component was mispelled will be automatically be left out because it cannot find a corresponding component. Thus, before starting any analysis, make sure that all the data has been loaded correctly.
 
