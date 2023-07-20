@@ -84,3 +84,14 @@ Scaling is also useful for interpreting the significance of a certain numerical 
 ### Explanation parameters
 `y_range ((minimum y, maximum y) | default: (0,1))` \
 What target range do you want to convert x in?
+
+
+
+
+
+# Convert short <-> long component
+
+Define regex 
+
+
+
