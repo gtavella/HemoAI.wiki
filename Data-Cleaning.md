@@ -75,13 +75,68 @@ Thus, whatever blood component was mispelled will be automatically be left out b
 
 As you can clearly see, numeric Blood Values consitute the majority of our data, and it's pretty much what any blood test is all about. 
 
-Numeric
+| Component (short)     |  Component (long)   |
+|--                     |--                   |
+| WBC                   | White Blood Count
+| BC                    | Blood Count
+| HGB                   | Hemoglobin
+| HCT                   |
+| MCV                   |
+| MCH                   |
+| MCHC                  |
+| PLT                   |
+| NEUT                  |
+| LYMPH                 |
+| EOS                   |
+| chol                  |
+| ALT                   |
+| AST                   |
+| creat                 |
+| trigl                 |
+| prot_tot              |
+| ser_iron              |
 
 
 
 Non-numeric
 
 
+
+
+# Reference scale
+
+My hemoglobin is low - how do you know? You can only know based on the comparison you make between the hemoglobin value and the interval, or range, of the recommended, normal values. We call the latter a _Reference scale_. \
+
+
+`comp_short` = shortened version of the blood component. LYMPH, PLT, WBC etc.	\
+`comp_long`  = long version of the blood component. Lymphocites, platelets, white blood cells etc. \
+`measure`    = in what scale the component gets measured. 10^6/μl, mg/dl, μg/dl etc.	\
+`min`	     = minimum value for this component    \
+`max`        = maximum value for this component    
+
+
+By default, I will use the Reference scale of my laboratory, where they do my analysis. Here:
+
+Component   |  Measure  | Minimum   |  Maximum  
+--          | --        | --        | --      
+WBC         |  10^3/μl  | 3.70      | 10.00
+BC          |  10^6/μl  | 4.06      | 6.00
+HGB         |  x g/dl   | 12.00     | 16.50
+HCT         |  %        | 37.00     | 50.00
+MCV         |  fl       | 80.00     | 98.00
+MCH         |  pg       | 26.00     | 31.20
+MCHC        |  g/dl     | 31.00     | 36.00
+PLT         |  10^3/μl  | 150.00    | 400.00
+NEUT        |  %        | 40.00     | 70.00
+LYMPH       |  %        | 20.00     | 40.00
+EOS         |  %        | 0.00      | 7.00
+chol        |  mg/dl    | 0.00      | 239.00
+ALT         |  U/L      | 0.00      | 50.00
+AST         |  U/L      | 17.00     | 59.00
+creat       |  mg/dl    | 0.66      | 1.25
+trigl       |  mg/dl    | 0.00      | 200.00
+prot_tot    |  g/dl     | 6.30      | 8.30
+ser_iron    |  μg/dl    | 37.00     | 158.00
 
 
 
