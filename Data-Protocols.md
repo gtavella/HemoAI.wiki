@@ -66,6 +66,22 @@ Let's now better understand what we can consider as Metadata and what we conside
 # Columns behavior 
 
 ## On Metadata
+The column names are 
+* **case insensitive**. blood type = Blood Type
+* **order sensitive**. blood_type = blood  type != type blood
+* only **characters allowed** are  `_` and ` `. blood_type = blood type != blood-type
+* **cannot have both short and long** version, either one or the other. 
+
+**Any naming different than this, and it will be treated as a different column.**
+
+| actual column name               |  match                                  | no match   
+|--                                |--                                       |--                    
+| blood_type                       | Blood Type, blood type, bloodtype       |   blood-type, type blood      
+| date_test                        | Date test, date   test                  | Test date, test-date  
+| HGB                              | hbg, _hbg                               | H-BG 
+
+
+
 After some self-debating, I've decided. Column names are unique, and column names who don't match exactly the already defined column names, will be left out.
 
 Therefore, when playing with column names, leave them exactly as they are. Don't modify anything, keep the case as it is.
